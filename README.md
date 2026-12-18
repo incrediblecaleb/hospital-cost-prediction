@@ -2,8 +2,7 @@
 
 Predict total hospital treatment cost (in GHS) from patient and admission details, using a tuned Ridge Regression model. Deployed with FastAPI + Docker.
 
-**Live Demo:** 👉 [https://hospital-cost-prediction.onrender.com](https://hospital-cost-prediction.onrender.com)  
-*Replace this link with your exact Render URL if it's different*
+**Live Demo:** 👉 [https://hospital-cost-api-latest.onrender.com](https://hospital-cost-api-latest.onrender.com)  
 
 **Docker Hub:** `cay43/hospital-cost-api:latest`
 
